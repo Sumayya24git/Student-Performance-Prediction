@@ -151,6 +151,15 @@ Student-Performance-Prediction/
 This application provides estimated academic grade predictions for educational purposes only. Predictions are not guaranteed results.
 
 
+## 📸 Project Screenshots
+
+### Prediction Result
+![Prediction Result](prediction.png)
+
+### Prediction History
+![Prediction History](history.png)
+
+
 
 \## Author
 
