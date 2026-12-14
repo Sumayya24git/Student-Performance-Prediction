@@ -1,0 +1,5 @@
+flask
+panads
+scikit-learn
+joblib
+matplotlib
