@@ -5,6 +5,16 @@
 A Machine Learning-based web application that predicts a student's final grade using study time and previous exam grades.
 
 
+## 📸 Project Screenshots
+
+### Prediction Result
+![Prediction Result](prediction.png)
+
+### Prediction History
+![Prediction History](history.png)
+
+
+
 
 \## Features
 
@@ -149,15 +159,6 @@ Student-Performance-Prediction/
 \## Disclaimer
 
 This application provides estimated academic grade predictions for educational purposes only. Predictions are not guaranteed results.
-
-
-## 📸 Project Screenshots
-
-### Prediction Result
-![Prediction Result](prediction.png)
-
-### Prediction History
-![Prediction History](history.png)
 
 
 
